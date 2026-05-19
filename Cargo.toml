@@ -1,0 +1,11 @@
+[package]
+name = "mmc"
+version = "0.1.0"
+edition = "2024"
+description = "Minimal Model Collection."
+license = "MPL-2.0"
+repository = "https://github.com/ferrosoft/mmc"
+keywords = ["geotechnical"]
+categories = ["science"]
+
+[dependencies]
